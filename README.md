@@ -8,6 +8,20 @@ Training for a hilly half marathon, rolling 10-miler, or fast flat 5K when you d
 
 ---
 
+## Screenshots
+
+### Generated Nearby Routes, Interactive Map & Elevation Comparison
+Matching the **Vermont 10 Miler** elevation profile around **Stowe, VT** — showing ranked route candidates with similarity breakdowns (`Dist`, `Gain`, `Loss`, `Shape`), active and alternative routes on OpenStreetMap, and the overlaid Target vs. Candidate elevation profile:
+
+![Generated routes on interactive Leaflet map with elevation profile comparison](docs/screenshots/route-map-results.png)
+
+### Importing a Target Event from an Elevation Chart Screenshot
+Uploading or pasting an elevation profile screenshot into the **Elevation Image** tab — Gemini on Vertex AI infers units, samples 1-mile intervals, and imputes between-mile elevation changes into a ready-to-match target profile:
+
+![Elevation chart image import and Gemini imputed target elevation profile preview](docs/screenshots/elevation-image-import.png)
+
+---
+
 ## Features
 
 - **Flexible Target Event Input** (`POST /api/import-event`):
