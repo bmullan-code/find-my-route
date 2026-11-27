@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TrainingCenterDatabase xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v2">
+  <Activities>
+    <Activity Sport="Running">
+      <Id>2026-05-01T08:00:00Z</Id>
+      <Lap StartTime="2026-05-01T08:00:00Z">
+        <TotalTimeSeconds>1500</TotalTimeSeconds>
+        <DistanceMeters>5000</DistanceMeters>
+        <Track>
+          <Trackpoint><Position><LatitudeDegrees>42.3551</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>20</AltitudeMeters><DistanceMeters>0</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3573483</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>25</AltitudeMeters><DistanceMeters>250</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3595966</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>30</AltitudeMeters><DistanceMeters>500</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3618449</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>35</AltitudeMeters><DistanceMeters>750</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3640932</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>40</AltitudeMeters><DistanceMeters>1000</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3663415</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>45</AltitudeMeters><DistanceMeters>1250</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3685898</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>50</AltitudeMeters><DistanceMeters>1500</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3708381</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>55</AltitudeMeters><DistanceMeters>1750</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3730864</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>60</AltitudeMeters><DistanceMeters>2000</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3753347</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>65</AltitudeMeters><DistanceMeters>2250</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.377583</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>70</AltitudeMeters><DistanceMeters>2500</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3798313</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>65</AltitudeMeters><DistanceMeters>2750</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3820796</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>60</AltitudeMeters><DistanceMeters>3000</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3843279</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>55</AltitudeMeters><DistanceMeters>3250</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3865762</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>50</AltitudeMeters><DistanceMeters>3500</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3888245</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>45</AltitudeMeters><DistanceMeters>3750</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3910728</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>40</AltitudeMeters><DistanceMeters>4000</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3933211</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>35</AltitudeMeters><DistanceMeters>4250</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3955694</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>30</AltitudeMeters><DistanceMeters>4500</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.3978177</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>25</AltitudeMeters><DistanceMeters>4750</DistanceMeters></Trackpoint>
+          <Trackpoint><Position><LatitudeDegrees>42.400066</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><AltitudeMeters>20</AltitudeMeters><DistanceMeters>5000</DistanceMeters></Trackpoint>
+        </Track>
+      </Lap>
+    </Activity>
+  </Activities>
+</TrainingCenterDatabase>

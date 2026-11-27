@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="find-my-route-e2e" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk><name>Multi-Segment 6K</name>
+    <trkseg>
+      <trkpt lat="42.3551" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.357798" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3604959" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3631939" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3658918" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3685898" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3712878" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3739857" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3766837" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3793817" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.3820796" lon="-71.0656"><ele>20</ele></trkpt>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="42.400066" lon="-71.0656"><ele>20</ele></trkpt>
+      <trkpt lat="42.402764" lon="-71.0656"><ele>25</ele></trkpt>
+      <trkpt lat="42.4054619" lon="-71.0656"><ele>30</ele></trkpt>
+      <trkpt lat="42.4081599" lon="-71.0656"><ele>35</ele></trkpt>
+      <trkpt lat="42.4108579" lon="-71.0656"><ele>40</ele></trkpt>
+      <trkpt lat="42.4135558" lon="-71.0656"><ele>45</ele></trkpt>
+      <trkpt lat="42.4162538" lon="-71.0656"><ele>50</ele></trkpt>
+      <trkpt lat="42.4189517" lon="-71.0656"><ele>55</ele></trkpt>
+      <trkpt lat="42.4216497" lon="-71.0656"><ele>60</ele></trkpt>
+      <trkpt lat="42.4243477" lon="-71.0656"><ele>65</ele></trkpt>
+      <trkpt lat="42.4270456" lon="-71.0656"><ele>70</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

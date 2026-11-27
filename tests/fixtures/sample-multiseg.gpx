@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="find-my-route-test" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Multi Segment Track</name>
+    <trkseg>
+      <trkpt lat="43.62000" lon="-72.52000"><ele>200.0</ele></trkpt>
+      <trkpt lat="43.62450" lon="-72.52000"><ele>212.0</ele></trkpt>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="43.64000" lon="-72.52000"></trkpt>
+      <trkpt lat="43.64450" lon="-72.52000"><ele>224.0</ele></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

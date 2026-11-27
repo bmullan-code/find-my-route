@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="find-my-route-e2e" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk><name>No Elevation 5K</name><trkseg>
+    <trkpt lat="42.3551" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3573483" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3595966" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3618449" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3640932" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3663415" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3685898" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3708381" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3730864" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3753347" lon="-71.0656"></trkpt>
+    <trkpt lat="42.377583" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3798313" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3820796" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3843279" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3865762" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3888245" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3910728" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3933211" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3955694" lon="-71.0656"></trkpt>
+    <trkpt lat="42.3978177" lon="-71.0656"></trkpt>
+    <trkpt lat="42.400066" lon="-71.0656"></trkpt>
+  </trkseg></trk>
+</gpx>

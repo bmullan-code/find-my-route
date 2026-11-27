@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="find-my-route-test"
+  xmlns="http://www.topografix.com/GPX/1/1"
+  xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1">
+  <metadata>
+    <name>Woodstock 5K Rolling Loop</name>
+  </metadata>
+  <trk>
+    <name>Woodstock 5K Rolling Loop</name>
+    <trkseg>
+      <trkpt lat="43.62400" lon="-72.52000">
+        <ele>210.0</ele>
+        <time>2026-06-01T08:00:00Z</time>
+        <extensions><gpxtpx:TrackPointExtension><gpxtpx:hr>142</gpxtpx:hr></gpxtpx:TrackPointExtension></extensions>
+      </trkpt>
+      <trkpt lat="43.62850" lon="-72.52000"><ele>222.0</ele><time>2026-06-01T08:02:30Z</time></trkpt>
+      <trkpt lat="43.63300" lon="-72.52000"><ele>238.0</ele><time>2026-06-01T08:05:00Z</time></trkpt>
+      <trkpt lat="43.63750" lon="-72.52000"><ele>250.0</ele><time>2026-06-01T08:07:30Z</time></trkpt>
+      <trkpt lat="43.63750" lon="-72.51380"><ele>242.0</ele><time>2026-06-01T08:10:00Z</time></trkpt>
+      <trkpt lat="43.63300" lon="-72.51380"><ele>228.0</ele><time>2026-06-01T08:12:30Z</time></trkpt>
+      <trkpt lat="43.62850" lon="-72.51380"><ele>234.0</ele><time>2026-06-01T08:15:00Z</time></trkpt>
+      <trkpt lat="43.62400" lon="-72.51380"><ele>218.0</ele><time>2026-06-01T08:17:30Z</time></trkpt>
+      <trkpt lat="43.62400" lon="-72.52000"><ele>210.0</ele><time>2026-06-01T08:20:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

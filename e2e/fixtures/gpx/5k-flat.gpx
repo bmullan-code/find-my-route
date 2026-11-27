@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="find-my-route-e2e" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Charles River Flat 5K</name></metadata>
+  <trk><name>Charles River Flat 5K</name><trkseg>
+    <trkpt lat="42.3551" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3562242" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3573483" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3584725" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3595966" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3607208" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3618449" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3629691" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3640932" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3652174" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3663415" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3674657" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3685898" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.369714" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3708381" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3719623" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3730864" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3742106" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3753347" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3764589" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.377583" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3787072" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3798313" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3809555" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3820796" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3832038" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3843279" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3854521" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3865762" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3877004" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3888245" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3899487" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3910728" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.392197" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3933211" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3944453" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.3955694" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3966936" lon="-71.0656"><ele>10.4</ele></trkpt>
+    <trkpt lat="42.3978177" lon="-71.0656"><ele>10</ele></trkpt>
+    <trkpt lat="42.3989419" lon="-71.0656"><ele>9.8</ele></trkpt>
+    <trkpt lat="42.400066" lon="-71.0656"><ele>10</ele></trkpt>
+  </trkseg></trk>
+</gpx>

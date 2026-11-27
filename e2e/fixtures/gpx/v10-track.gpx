@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0" creator="find-my-route-e2e" xmlns="http://www.topografix.com/GPX/1/0">
+  <trk><name>Legacy GPX 1.0 5K</name><trkseg>
+    <trkpt lat="42.3551" lon="-71.0656"><ele>100</ele><time>2026-05-01T08:00:00.000Z</time></trkpt>
+    <trkpt lat="42.3573483" lon="-71.0656"><ele>105</ele><time>2026-05-01T08:01:00.000Z</time></trkpt>
+    <trkpt lat="42.3595966" lon="-71.0656"><ele>110</ele><time>2026-05-01T08:02:00.000Z</time></trkpt>
+    <trkpt lat="42.3618449" lon="-71.0656"><ele>115</ele><time>2026-05-01T08:03:00.000Z</time></trkpt>
+    <trkpt lat="42.3640932" lon="-71.0656"><ele>120</ele><time>2026-05-01T08:04:00.000Z</time></trkpt>
+    <trkpt lat="42.3663415" lon="-71.0656"><ele>125</ele><time>2026-05-01T08:05:00.000Z</time></trkpt>
+    <trkpt lat="42.3685898" lon="-71.0656"><ele>130</ele><time>2026-05-01T08:06:00.000Z</time></trkpt>
+    <trkpt lat="42.3708381" lon="-71.0656"><ele>135</ele><time>2026-05-01T08:07:00.000Z</time></trkpt>
+    <trkpt lat="42.3730864" lon="-71.0656"><ele>140</ele><time>2026-05-01T08:08:00.000Z</time></trkpt>
+    <trkpt lat="42.3753347" lon="-71.0656"><ele>145</ele><time>2026-05-01T08:09:00.000Z</time></trkpt>
+    <trkpt lat="42.377583" lon="-71.0656"><ele>150</ele><time>2026-05-01T08:10:00.000Z</time></trkpt>
+    <trkpt lat="42.3798313" lon="-71.0656"><ele>145</ele><time>2026-05-01T08:11:00.000Z</time></trkpt>
+    <trkpt lat="42.3820796" lon="-71.0656"><ele>140</ele><time>2026-05-01T08:12:00.000Z</time></trkpt>
+    <trkpt lat="42.3843279" lon="-71.0656"><ele>135</ele><time>2026-05-01T08:13:00.000Z</time></trkpt>
+    <trkpt lat="42.3865762" lon="-71.0656"><ele>130</ele><time>2026-05-01T08:14:00.000Z</time></trkpt>
+    <trkpt lat="42.3888245" lon="-71.0656"><ele>125</ele><time>2026-05-01T08:15:00.000Z</time></trkpt>
+    <trkpt lat="42.3910728" lon="-71.0656"><ele>120</ele><time>2026-05-01T08:16:00.000Z</time></trkpt>
+    <trkpt lat="42.3933211" lon="-71.0656"><ele>115</ele><time>2026-05-01T08:17:00.000Z</time></trkpt>
+    <trkpt lat="42.3955694" lon="-71.0656"><ele>110</ele><time>2026-05-01T08:18:00.000Z</time></trkpt>
+    <trkpt lat="42.3978177" lon="-71.0656"><ele>105</ele><time>2026-05-01T08:19:00.000Z</time></trkpt>
+    <trkpt lat="42.400066" lon="-71.0656"><ele>100</ele><time>2026-05-01T08:20:00.000Z</time></trkpt>
+  </trkseg></trk>
+</gpx>

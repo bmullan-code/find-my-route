@@ -1,0 +1,32 @@
+# Dependencies & build outputs
+node_modules
+.next
+out
+build
+coverage
+
+# Version control & agent metadata
+.git
+.gitignore
+.agents
+
+# Tests & test artifacts
+e2e
+tests
+playwright.config.ts
+playwright-report
+test-results
+vitest.config.ts
+
+# Local env, OS & docs
+.env*
+.DS_Store
+*.pem
+*.tsbuildinfo
+npm-debug.log*
+plan.md
+spec.md
+README.md
+Dockerfile*
+.dockerignore
+cloudbuild.yaml

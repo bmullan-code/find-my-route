@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TrainingCenterDatabase xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v2">
+  <Courses>
+    <Course>
+      <Name>Quechee Ridge Course</Name>
+      <Track>
+        <Trackpoint>
+          <Time>2026-06-01T09:00:00Z</Time>
+          <Position><LatitudeDegrees>43.64500</LatitudeDegrees><LongitudeDegrees>-72.42000</LongitudeDegrees></Position>
+          <AltitudeMeters>180.0</AltitudeMeters>
+          <DistanceMeters>0.0</DistanceMeters>
+        </Trackpoint>
+        <Trackpoint>
+          <Time>2026-06-01T09:04:00Z</Time>
+          <Position><LatitudeDegrees>43.65000</LatitudeDegrees><LongitudeDegrees>-72.42000</LongitudeDegrees></Position>
+          <AltitudeMeters>210.0</AltitudeMeters>
+          <DistanceMeters>555.97</DistanceMeters>
+        </Trackpoint>
+        <Trackpoint>
+          <Time>2026-06-01T09:08:00Z</Time>
+          <Position><LatitudeDegrees>43.65500</LatitudeDegrees><LongitudeDegrees>-72.42000</LongitudeDegrees></Position>
+          <AltitudeMeters>195.0</AltitudeMeters>
+          <DistanceMeters>1111.95</DistanceMeters>
+        </Trackpoint>
+      </Track>
+    </Course>
+  </Courses>
+</TrainingCenterDatabase>

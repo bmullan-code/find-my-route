@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.0" creator="find-my-route-test" xmlns="http://www.topografix.com/GPX/1/0">
+  <rte>
+    <name>River Valley Out-and-Back</name>
+    <rtept lat="43.62000" lon="-72.53000"><ele>200.0</ele></rtept>
+    <rtept lat="43.62500" lon="-72.52500"><ele>215.0</ele></rtept>
+    <rtept lat="43.63000" lon="-72.52000"><ele>205.0</ele></rtept>
+  </rte>
+</gpx>

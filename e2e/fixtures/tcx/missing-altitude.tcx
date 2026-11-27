@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TrainingCenterDatabase xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v2">
+  <Courses><Course><Name>Missing Alt 2.5K</Name><Track>
+    <Trackpoint><Position><LatitudeDegrees>42.3551</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><DistanceMeters>0</DistanceMeters></Trackpoint>
+    <Trackpoint><Position><LatitudeDegrees>42.3595966</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><DistanceMeters>500</DistanceMeters></Trackpoint>
+    <Trackpoint><Position><LatitudeDegrees>42.3640932</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><DistanceMeters>1000</DistanceMeters></Trackpoint>
+    <Trackpoint><Position><LatitudeDegrees>42.3685898</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><DistanceMeters>1500</DistanceMeters></Trackpoint>
+    <Trackpoint><Position><LatitudeDegrees>42.3730864</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><DistanceMeters>2000</DistanceMeters></Trackpoint>
+    <Trackpoint><Position><LatitudeDegrees>42.377583</LatitudeDegrees><LongitudeDegrees>-71.0656</LongitudeDegrees></Position><DistanceMeters>2500</DistanceMeters></Trackpoint>
+  </Track></Course></Courses>
+</TrainingCenterDatabase>

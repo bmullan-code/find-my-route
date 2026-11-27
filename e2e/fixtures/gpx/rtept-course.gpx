@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="find-my-route-e2e" xmlns="http://www.topografix.com/GPX/1/1">
+  <rte><name>Boulder Route Course 5K</name>
+    <rtept lat="40.015" lon="-105.2705"><ele>100</ele></rtept>
+    <rtept lat="40.0172483" lon="-105.2705"><ele>110</ele></rtept>
+    <rtept lat="40.0194966" lon="-105.2705"><ele>120</ele></rtept>
+    <rtept lat="40.0217449" lon="-105.2705"><ele>130</ele></rtept>
+    <rtept lat="40.0239932" lon="-105.2705"><ele>140</ele></rtept>
+    <rtept lat="40.0262415" lon="-105.2705"><ele>150</ele></rtept>
+    <rtept lat="40.0284898" lon="-105.2705"><ele>140</ele></rtept>
+    <rtept lat="40.0307381" lon="-105.2705"><ele>130</ele></rtept>
+    <rtept lat="40.0329864" lon="-105.2705"><ele>120</ele></rtept>
+    <rtept lat="40.0352347" lon="-105.2705"><ele>110</ele></rtept>
+    <rtept lat="40.037483" lon="-105.2705"><ele>100</ele></rtept>
+    <rtept lat="40.0397313" lon="-105.2705"><ele>110</ele></rtept>
+    <rtept lat="40.0419796" lon="-105.2705"><ele>120</ele></rtept>
+    <rtept lat="40.0442279" lon="-105.2705"><ele>130</ele></rtept>
+    <rtept lat="40.0464762" lon="-105.2705"><ele>140</ele></rtept>
+    <rtept lat="40.0487245" lon="-105.2705"><ele>150</ele></rtept>
+    <rtept lat="40.0509728" lon="-105.2705"><ele>140</ele></rtept>
+    <rtept lat="40.0532211" lon="-105.2705"><ele>130</ele></rtept>
+    <rtept lat="40.0554694" lon="-105.2705"><ele>120</ele></rtept>
+    <rtept lat="40.0577177" lon="-105.2705"><ele>110</ele></rtept>
+    <rtept lat="40.059966" lon="-105.2705"><ele>100</ele></rtept>
+  </rte>
+</gpx>
